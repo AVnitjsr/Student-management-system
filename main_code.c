@@ -101,7 +101,7 @@ void record()
             }
         if(found==1)
             {
-                printf("\t########### RECORD IS ###########\n\n");
+                printf("\t############ RECORD IS ###########\n\n");
                 printf("\nNAME=%s\nREGISTRATION NO:%s\nFATHER'S NAME:%s\nMOTHER'S NAME:%s\nDEPARTMENT:%s\nEMAIL ADDRESS:%s\nPHONE NO:%Ld\nCATAGORY:%s\nSEX:%s\n\n\n",stu.name,stu.reg,stu.father_name,stu.mother_name,stu.department,stu.email_id,stu.phone_no,stu.catagory,stu.sex);
             }
         else
